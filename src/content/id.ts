@@ -231,7 +231,7 @@ export const id = {
           "Laba rugi, neraca, dan arus kas",
         ],
         audience: "Bisnis Indonesia · Tim keuangan · Bisa terhubung dengan Sissi Kasir",
-        badge: "Uji coba gratis 30 hari",
+        badge: "Uji coba gratis 14 hari",
         cta: "Kunjungi Sissi Accounting",
         visual: {
           kind: "screen",

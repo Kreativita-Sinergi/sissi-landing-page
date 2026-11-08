@@ -153,7 +153,7 @@ export const en: Dictionary = {
           "Profit & loss, balance sheet, and cash flow",
         ],
         audience: "Indonesian businesses · Finance teams · Connects with Sissi Kasir",
-        badge: "30-day free trial",
+        badge: "14-day free trial",
         cta: "Visit Sissi Accounting",
         visual: {
           ...id.products.items[2].visual,

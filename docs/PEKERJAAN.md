@@ -44,6 +44,7 @@ _(kosong)_
 
 ## Selesai (terbaru di atas)
 
+- 2026-11-08 · Lencana kartu Sissi POS: uji coba gratis 14 hari (ID/EN), mengikuti perubahan uji coba Pro.
 - **2026-11-01 · Kebijakan privasi (S; Claude Opus 5.5; permintaan pemilik, cabang `privasi`, menunggu reviu)** —
   Google Cloud OAuth meminta URL kebijakan privasi. Alamat berbahasa Inggris di kedua bahasa (keputusan pemilik):
   `/privacy` & `/en/privacy` (`privacyPath` di `locales.ts`). `LanguageSwitch` menerima `pathFor`; `Footer` menerima
