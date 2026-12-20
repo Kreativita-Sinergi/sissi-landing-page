@@ -54,7 +54,7 @@ Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · TypeScript · lucide-re
 - `src/lib/seo.ts` — `siteUrl` (env `NEXT_PUBLIC_SITE_URL`, bawaan https://sissi.id), `contentUpdated`
   (**ubah saat isi berubah**), `homeMetadata(locale)` (canonical + hreflang + Open Graph per bahasa),
   `homeJsonLd(locale)` (Organization/WebSite/WebPage/FAQPage). `src/lib/og-image.tsx` — gambar OG per bahasa.
-- `public/brand/` — logo (salinan `../assets`); `public/products/` — tangkapan layar asli aplikasi & situs.
+- `public/brand/` — logo (salinan `~/Dev/My Project/Desain Grafis/Sissi/brand-aset`); `public/products/` — tangkapan layar asli aplikasi & situs.
 - Formulir kontak **tanpa server**: menyusun pesan lalu membuka `wa.me` atau `mailto:`.
 
 ## 3. Perintah

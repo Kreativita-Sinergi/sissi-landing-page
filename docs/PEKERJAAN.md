@@ -112,7 +112,7 @@ _(kosong)_
   lama. Label "Sissi Kasir" → "Sissi · Software, aplikasi & IoT". Judul → "Kami membuat software untuk usahamu."
   (tanpa "Indonesia", karena target pasar meluas).
 - **2026-10-14 · Hero kolase (M; Claude Opus 5.5; masukan pemilik)** — foto dari pemilik
-  (`../assets/education-students-happy-asian-woman-…jpg`) dihapus latarnya tanpa halo: masker Vision
+  (`~/Dev/My Project/Desain Grafis/Sissi/brand-aset/education-students-happy-asian-woman-…jpg`) dihapus latarnya tanpa halo: masker Vision
   (`scripts/hapus-latar-masker.swift`) + matting dua warna (`scripts/hapus-latar-matting.py`: alpha = proyeksi
   (C−B) ke (H−B), warna tepi = warna subjek terdekat). Diperiksa di latar gelap/putih/oranye. Komposisi meniru contoh
   pemilik: panel abu (sweter oranye bentrok dengan panel oranye), potongan UI asli Kasir — grafik & panel pesanan di
