@@ -55,6 +55,9 @@ Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · TypeScript · lucide-re
   (**ubah saat isi berubah**), `homeMetadata(locale)` (canonical + hreflang + Open Graph per bahasa),
   `homeJsonLd(locale)` (Organization/WebSite/WebPage/FAQPage). `src/lib/og-image.tsx` — gambar OG per bahasa.
 - `public/brand/` — logo (salinan `~/Dev/My Project/Desain Grafis/Sissi/brand-aset`); `public/products/` — tangkapan layar asli aplikasi & situs.
+- Gambar: `scripts/images.mjs` (otomatis lewat `predev`/`prebuild`) membuat varian WebP dari gambar di `public/` ke
+  `public/_img/` (tidak masuk git); `src/lib/image-loader.ts` memakainya untuk `next/image`. Lebar di
+  `src/lib/image-widths.json`. Gambar baru saat server dev berjalan → `npm run images`.
 - Formulir kontak **tanpa server**: menyusun pesan lalu membuka `wa.me` atau `mailto:`.
 
 ## 3. Perintah

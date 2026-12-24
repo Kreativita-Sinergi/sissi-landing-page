@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import imageWidths from "./src/lib/image-widths.json";
 
 const dev = process.env.NODE_ENV !== "production";
 
@@ -35,8 +36,16 @@ const nextConfig: NextConfig = {
   experimental: { globalNotFound: true, agentUpgrade: "security" },
   partialPrefetching: true,
   poweredByHeader: false,
+  // Varian dibuat sharp saat build (scripts/images.mjs), bukan oleh Image Optimization Vercel (kuota terbatas).
+  images: { loader: "custom", loaderFile: "./src/lib/image-loader.ts", ...imageWidths },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      {
+        source: "/_img/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+    ];
   },
   turbopack: {
     rules: {

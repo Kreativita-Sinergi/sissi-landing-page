@@ -3,7 +3,7 @@
 > **Dokumen hidup.** Agent/kontributor WAJIB membacanya di awal sesi dan memperbaruinya di akhir sesi.
 > Hanya lokal di repo ini.
 
-Terakhir diperbarui: **2026-11-01** · oleh: Claude Opus 5.5 (kebijakan privasi)
+Terakhir diperbarui: **2026-12-24** · oleh: Claude Opus 5.6 (varian WebP)
 
 ## Menunggu reviu sebelum merge
 
@@ -44,6 +44,9 @@ _(kosong)_
 
 ## Selesai (terbaru di atas)
 
+- **2026-12-24 · Varian WebP dibuat saat build (S; Claude Opus 5.6; permintaan pemilik)** — `next/image` memakai custom
+  loader + `sharp`, bukan Image Optimization Vercel, karena kuota transformasi paket gratis pernah habis. Build Command
+  di Vercel harus `npm run build` (bukan `next build`), jika tidak semua gambar 404.
 - 2026-11-08 · Lencana kartu Sissi POS: uji coba gratis 14 hari (ID/EN), mengikuti perubahan uji coba Pro.
 - **2026-11-01 · Kebijakan privasi (S; Claude Opus 5.5; permintaan pemilik, cabang `privasi`, menunggu reviu)** —
   Google Cloud OAuth meminta URL kebijakan privasi. Alamat berbahasa Inggris di kedua bahasa (keputusan pemilik):
